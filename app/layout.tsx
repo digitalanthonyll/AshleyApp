@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Transcript App',
+  title: "Ashley's App",
   description: 'Audio transcription with speaker labels and AI summary',
 };
 
